@@ -49,5 +49,5 @@ Repository: [sales-analytics-dashboard](https://github.com/garvit183/sales-analy
 ## Contact
 
 - GitHub: [garvit183](https://github.com/garvit183)
-- LinkedIn: Add your LinkedIn profile link here
-- Email: Add your email here
+- LinkedIn: [garvit183](https://www.linkedin.com/in/garvit183)
+- Email: garvitsharma183@gmail.com
