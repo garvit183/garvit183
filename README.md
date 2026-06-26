@@ -1,53 +1,35 @@
 # Hi, I'm Garvit Sharma
 
-## About Me
+I am a B.Tech Artificial Intelligence and Machine Learning student at Manipal University Jaipur. I like building small, practical data projects with Python, SQL, and visualization tools.
 
-I am a B.Tech student in Artificial Intelligence and Machine Learning at Manipal University Jaipur.
+Right now I am focusing on analytics, automation, dashboards, and using data to answer business questions.
 
-Current CGPA: 6.72
-
-I am interested in machine learning, data science, and working with data to find useful patterns and insights. I am currently building projects to improve my practical skills in Python, SQL, and data analysis.
-
-## Tech Stack
+## What I Work With
 
 - Python
-- SQL
-- Machine Learning
-- Data Science
-- Git
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
+- SQL / SQLite
+- Pandas, NumPy
+- Matplotlib, Seaborn
+- Data cleaning and analysis
+- Basic machine learning
+- Git and GitHub
 
 ## Featured Projects
 
-### Galaxy Classification
+| Project | What it shows | Tech |
+|---|---|---|
+| [Sales Analytics Dashboard](https://github.com/garvit183/sales-analytics-dashboard) | Cleans sales data, runs SQL-style analysis, and generates charts for business insights | Python, Pandas, SQLite, Seaborn |
+| [Galaxy Classification](https://github.com/garvit183/galaxy-classification) | End-to-end ML pipeline with feature engineering, model comparison, and visualizations | Python, Scikit-learn, Pandas |
 
-Machine learning project for classifying astronomical objects using SDSS-like data.
+## Currently Improving
 
-Tech used: Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
-
-Repository: [galaxy-classification](https://github.com/garvit183/galaxy-classification)
-
-### Sales Analytics Dashboard
-
-Data analytics project for analyzing sales data by region, product, month, and customer type.
-
-Tech used: Python, Pandas, NumPy, Matplotlib, Seaborn, SQL
-
-Repository: [sales-analytics-dashboard](https://github.com/garvit183/sales-analytics-dashboard)
-
-## Currently Learning
-
-- Machine learning model evaluation
-- SQL for data analysis
-- Data visualization
-- Data cleaning and preprocessing
-- Basic data engineering concepts
+- SQL for analytics and reporting
+- Dashboard design
+- Automating repetitive reporting tasks
+- Cleaner documentation for my projects
 
 ## Contact
 
-- GitHub: [garvit183](https://github.com/garvit183)
 - LinkedIn: [garvit183](https://www.linkedin.com/in/garvit183)
+- GitHub: [garvit183](https://github.com/garvit183)
 - Email: garvitsharma183@gmail.com
